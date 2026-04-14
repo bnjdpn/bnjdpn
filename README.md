@@ -26,7 +26,17 @@ I build production systems in Java/Spring Boot and ship iOS apps — without wri
 
 All built with Claude Code + XcodeBuildMCP + App Store Connect MCP — from UX design to App Store publication:
 
-**LoadSense** · **TempoReps** · **PRVault** · **NeatShift** · **BrewMeter** · **GrooveLog** · **FastZen** · **Petites Gouttes** · **Petites Bouchées**
+| App | Description | App Store |
+|-----|-------------|-----------|
+| **LoadSense** | Recovery score based on HRV & training load | [📲 Download](https://apps.apple.com/fr/app/loadsense-r%C3%A9cup%C3%A9ration/id6758211103) |
+| **TempoReps** | EMOM, HIIT & tempo training timer | [📲 Download](https://apps.apple.com/fr/app/temporeps-timer-musculation/id6758854166) |
+| **PRVault** | PR tracking & 1RM calculator | [📲 Download](https://apps.apple.com/fr/app/prvault-suivi-muscu-cardio/id6758960761) |
+| **NeatShift** | Smart chore distribution with iCloud sharing | [📲 Download](https://apps.apple.com/fr/app/neatshift-corv%C3%A9es-maison/id6759961773) |
+| **BrewMeter** | Caffeine tracking & sleep impact | [📲 Download](https://apps.apple.com/fr/app/brewmeter-suivi-caf%C3%A9ine/id6760132566) |
+| **GrooveLog** | Grease the Groove strength programming | [📲 Download](https://apps.apple.com/fr/app/groovelog-suivi-de-force/id6760195408) |
+| **FastZen** | Intermittent fasting tracker | [📲 Download](https://apps.apple.com/fr/app/fastzen-jeune-intermittent/id6761484595) |
+| **Petites Gouttes** | Frozen breast milk inventory | [📲 Download](https://apps.apple.com/fr/app/petites-gouttes/id6760202126) |
+| **Petites Bouchées** | Baby food diversification | [📲 Download](https://apps.apple.com/fr/app/petites-bouchees/id6760203890) |
 
 ## Stack
 
